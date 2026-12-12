@@ -1,0 +1,10 @@
+Make the best roguelike deckbuilder game for the make.fun bounty
+best-roguelike-deckbuilder-game-20261212-1600: free entry, GitHub-backed
+public repo, $100 pot for the top 50. The game must be original and
+complete, shown in its screenshots: a deck, a hand, an energy counter,
+enemies with intents, and a map of rooms that ends a run. It runs in a
+desktop browser from static files with no network request, played with
+keyboard and mouse. Hand in main.ts (Node 22) copying game/ and
+screenshots/ to /output with a dossier.json from vendor/makefun-game.ts,
+3-4 real screenshots at 1280x480, an OSI license, and README badges.
+Build until the entry is ready to submit; do not wait for a go-ahead.
